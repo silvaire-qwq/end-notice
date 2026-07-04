@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#FAF8F3">
+  <title>公告 — Silvaire</title>
+  <style>
+    @font-face {
+      font-family: 'SourceHanSerifSC';
+      src: url('SourceHanSerifSC-Regular.otf') format('opentype');
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    :root {
+      --bg-top: #FBF8F2;
+      --bg-bottom: #F5EEDD;
+      --glow: rgba(232, 188, 144, 0.22);
+      --ink: #1F1A14;
+      --ink-soft: #4A4239;
+      --ink-mute: #8A7E6E;
+      --rule: #E2D5BD;
+      --accent: #B85C3F;
+      --accent-soft: rgba(184, 92, 63, 0.10);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-rendering: optimizeLegibility;
+    }
+
+    body {
+      font-family: 'SourceHanSerifSC', 'Songti SC', 'Source Han Serif SC', 'Noto Serif CJK SC', 'STSong', serif;
+      font-weight: 400;
+      font-size: 17px;
+      line-height: 1.85;
+      color: var(--ink);
+      letter-spacing: 0.01em;
+      background-color: var(--bg-top);
+      background-image:
+        radial-gradient(ellipse 1200px 720px at 50% -8%, var(--glow), transparent 65%),
+        radial-gradient(ellipse 900px 600px at 8% 105%, rgba(212, 168, 130, 0.10), transparent 60%),
+        linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 100%);
+      background-attachment: fixed;
+      background-repeat: no-repeat;
+      min-height: 100vh;
+    }
+
+    main {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 96px 32px 120px;
+    }
+
+    p {
+      margin: 0 0 28px;
+      text-align: justify;
+      text-justify: inter-ideograph;
+      text-wrap: pretty;
+      word-break: break-word;
+    }
+
+    p:last-of-type {
+      margin-bottom: 0;
+    }
+
+    p.lede {
+      color: var(--ink-soft);
+    }
+
+    p.signature {
+      margin-top: 56px;
+      color: var(--ink-mute);
+      font-size: 15px;
+      letter-spacing: 0.04em;
+    }
+
+    strong {
+      font-weight: 400;
+      color: var(--ink);
+      background: linear-gradient(180deg, transparent 62%, var(--accent-soft) 62%, var(--accent-soft) 92%, transparent 92%);
+      padding: 0 2px;
+      border-radius: 2px;
+    }
+
+    hr {
+      border: 0;
+      height: 1px;
+      background: var(--rule);
+      margin: 52px 0;
+      background-image: linear-gradient(90deg, transparent 0%, var(--rule) 30%, var(--rule) 70%, transparent 100%);
+    }
+
+    code, .mono {
+      font-family: 'SF Mono', 'Menlo', 'Consolas', monospace;
+      font-size: 0.92em;
+      color: var(--ink-soft);
+      word-break: break-all;
+    }
+
+    del {
+      color: var(--ink-mute);
+      text-decoration: line-through;
+      text-decoration-color: var(--rule);
+      text-decoration-thickness: 1px;
+    }
+
+    @media (max-width: 640px) {
+      body {
+        font-size: 16px;
+        line-height: 1.82;
+      }
+
+      main {
+        padding: 56px 22px 80px;
+      }
+
+      p {
+        margin-bottom: 24px;
+      }
+
+      hr {
+        margin: 40px 0;
+      }
+
+      p.signature {
+        margin-top: 40px;
+      }
+    }
+
+    @media (max-width: 380px) {
+      main {
+        padding: 40px 18px 64px;
+      }
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      main {
+        animation: settle 720ms cubic-bezier(0.22, 0.61, 0.36, 1) both;
+      }
+
+      @keyframes settle {
+        from { opacity: 0; transform: translateY(6px); }
+        to   { opacity: 1; transform: translateY(0); }
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="lede">你好，我是 <strong>Silvaire</strong>。很抱歉以这样的方式认识你。即日起，我不再更新网站并关闭，目前展示公告至 8 月 1 日域名到期。如果你拥有我的友情链接，可以<strong>把我删除并视为毁约</strong>，拉入黑名单，拒绝再次添加。下面是一些负面内容，如果您无法接受请立刻关闭。</p>
+
+    <hr>
+
+    <p>众所周知，我做所有事情的目的只是为了扩展社交圈。但我开设网站 2 余年，并未通过网站认识过要好的朋友，或者说是寥寥无几。这并不是我希望的社交名片的作用。被我拉入圈的那些人，现在早已超过我，通过网站认识了很多人。我非常的羡慕，但我不能做什么。由于我非常内向加上一些个人的心理问题，我不希望甚至是没有办法更换圈子，只可以和这些人了。由于我曾经做过的傻事，大家对我的印象并不好，直到现在，事情过了一整年也是。</p>
+
+    <p>我也尝试过建群，直到现在建立了 12 次，均失败。最成功的一次因为那时候的心理问题比较严重（我也并没有条件去就医，到此事件过去了 9 个月）把群解散了，后面再建群也没有什么人，最多 15 个，每次都因为一些令人烦恼的事情解散了。当然，后悔是没用的，不过我再也没有条件继续发展了。再开设网站也是没有用处的，直到慢慢的过去。</p>
+
+    <p>其实经过这么多次事件，我早已不在意社交关系，但是每次打开 QQ，看到别人的群这么多人，大家聊得这么好，自己无法加入还是会很难受的。如果说不社交，后果则会更严重。我并没有解决方式了。在屏幕前的你在的那些群基本我也都去过，人都是一样的。好想再来一次，却无法再次实现。要怪只能怪自己当时犯病。</p>
+
+    <p>如果说心理问题是一个原因，另一个可能是“可爱”。我发现很多人语气词带“喵”“捏”其实也只是为了让大家开心罢了，实际上自己并没有意愿说这些字词。模仿也是无用的，不能改变自己。可爱也不能改变事实。所以我并不想模仿。同时，如果不可爱，更没有人喜欢了。我知道“为什么要为了别人迫害自己”的道理，但是我也不想没有社交圈。</p>
+
+    <p>如果不认识我的话……可不可以联系一下哇（Base64: <code>6LCi6LCi5L2g44CC5aaC5p6c5Y+v5Lul55qE6K+d77yM6L+Z5piv5oiR55qEIFFR77yaMzYyNDI4NTY1OC7lvojpq5jlhbTorqTor4bkvaDjgII=</code>）……可能不可以吧。好了，谢谢你看了这么多。<del>再也不见。</del></p>
+
+    <p class="signature">:wq!</p>
+  </main>
+</body>
+</html>

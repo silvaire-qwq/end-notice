@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#FAF8F3">
+  <meta name="theme-color" content="#FAF8F3" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1B1813" media="(prefers-color-scheme: dark)">
   <title>公告 — Silvaire</title>
   <style>
     @font-face {
@@ -15,15 +16,32 @@
     }
 
     :root {
+      color-scheme: light dark;
       --bg-top: #FBF8F2;
       --bg-bottom: #F5EEDD;
       --glow: rgba(232, 188, 144, 0.22);
+      --glow-2: rgba(212, 168, 130, 0.10);
       --ink: #1F1A14;
       --ink-soft: #4A4239;
       --ink-mute: #8A7E6E;
       --rule: #E2D5BD;
       --accent: #B85C3F;
       --accent-soft: rgba(184, 92, 63, 0.10);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg-top: #1B1813;
+        --bg-bottom: #13110D;
+        --glow: rgba(232, 158, 110, 0.16);
+        --glow-2: rgba(210, 140, 95, 0.10);
+        --ink: #ECE3D0;
+        --ink-soft: #BFB39A;
+        --ink-mute: #8A7F6D;
+        --rule: #2E2920;
+        --accent: #E8946A;
+        --accent-soft: rgba(232, 148, 106, 0.20);
+      }
     }
 
     *, *::before, *::after {
@@ -52,7 +70,7 @@
       background-color: var(--bg-top);
       background-image:
         radial-gradient(ellipse 1200px 720px at 50% -8%, var(--glow), transparent 65%),
-        radial-gradient(ellipse 900px 600px at 8% 105%, rgba(212, 168, 130, 0.10), transparent 60%),
+        radial-gradient(ellipse 900px 600px at 8% 105%, var(--glow-2), transparent 60%),
         linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 100%);
       background-attachment: fixed;
       background-repeat: no-repeat;
@@ -99,7 +117,6 @@
     hr {
       border: 0;
       height: 1px;
-      background: var(--rule);
       margin: 52px 0;
       background-image: linear-gradient(90deg, transparent 0%, var(--rule) 30%, var(--rule) 70%, transparent 100%);
     }
@@ -114,7 +131,7 @@
     del {
       color: var(--ink-mute);
       text-decoration: line-through;
-      text-decoration-color: var(--rule);
+      text-decoration-color: color-mix(in srgb, var(--ink) 35%, transparent);
       text-decoration-thickness: 1px;
     }
 
